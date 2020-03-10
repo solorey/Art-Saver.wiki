@@ -1,0 +1,19 @@
+This is information specific to Pixiv.
+
+What meta is saved
+
+```
+{site}: {
+    {userId}: [ {submissionId}, ⋯ ],
+        ⋮
+}
+```
+
+## Options
+
+### Save Uqoira as
+- **Multiple Files** : Download the uqoira like a submission with multiple pages using the `Save Multiple Files as` option.
+- **ZIP** : Download as a `.zip` file. The filenames are structured as `<page>_ms<milliseconds>.<ext>`.
+- **APNG** : Download as a animated `.png` image.
+- **GIF** : Download as a `.gif` image.
+- **WEBM** : Download as a `.webm` video.
