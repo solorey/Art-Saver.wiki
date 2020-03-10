@@ -1,6 +1,6 @@
 This is information about the general global options.
 
-For more specific site options, check out [Supported-Sites](https://github.com/solorey/Art-Saver/wiki/Supported-Sites).
+For more specific site options, check out [Supported Sites](https://github.com/solorey/Art-Saver/wiki/Supported-Sites).
 
 ## How the download information is saved
 For every submission that is downloaded, only three pieces of information are saved for later use.
@@ -8,7 +8,7 @@ For every submission that is downloaded, only three pieces of information are sa
 - **User** : `string`
 - **Id** : `integer`
 
-The information is stored in a json structure as follows
+The information is stored in a `json` structure as follows
 ```
 {
     <Site>: {
