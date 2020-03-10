@@ -54,5 +54,5 @@ If the search box is a list of
 
 Typing in the search bar will immediately start filtering the list. Searching is case insensitive.
 
-The search bar supports JavaScript Regular expressions. Just type the expression do not include beginning and end `/`.
+The search bar supports JavaScript regular expressions. Just type the expression do not wrap it in `/`.
 
