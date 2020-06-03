@@ -6,7 +6,7 @@ This page is for basic information about the buttons that will show up on images
 
 <img src="https://github.com/solorey/Art-Saver/blob/master/icons/download.svg" width=32 height=32>
 
-Hovering over a thumbnail will show a download button in the upper left corner. Simply click the button or use the hotkey `D` to download the submission.
+Hovering over a thumbnail will show a download button in the upper left corner. Simply click the button or use the hotkey `d` to download the submission.
 
 ### Error
 
@@ -32,4 +32,4 @@ Hovering over a Check will show a tooltip of the user and submission id associat
 
 <img src="https://github.com/solorey/Art-Saver/blob/master/icons/remove.svg" width=32 height=32>
 
-When hovering over a Check, the remove button appears. When clicked the submission saved is removed from the userlist and the download button will reappear.
+When hovering over a Check, the remove button appears. When clicked the submission saved is removed from the userlist and the download button will reappear. This will not delete the downloaded file, only the record that it has been saved.
