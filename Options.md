@@ -40,6 +40,12 @@ This does not replace spaces written in the options menu.
 
 Useful if you are going for filenames without spaces.
 
+### Open Save As prompt
+Use the Save As prompt to choose where to save the file. *Warning!* This will open multiple prompts if the submission being downloaded has multiple pages.
+
+### Icons Size
+Set the size of the icons that appear over the thumbnails. The number corresponds to the width and height of the icon in pixels.
+
 ## General Site Options
 ### Making the filestring
 For every site there are options to create filestrings to customize the output filename or folder.
