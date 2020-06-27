@@ -41,12 +41,11 @@ for potentially a higher resolution image.
 If the new image path exists and the file size is greater, then the download url is changed to the new path.
 
 ### Download stash links in description
+v1.3.1 - only works for images
 
 Sometimes the user may include links to `Sta.sh` in the description of the submission. `Sta.sh` is simply a site for DeviantArt that holds content before publicly posting it to DeviantArt. A user may use `Sta.sh` as a way to hold "alts" or versions of the submission with slight changes.
 
 Enable this setting to download all content from the `Sta.sh` links.
-
-If the `Sta.sh` url is a group that contains a subgroup then the url is opened in a new tab to get information that is rendered from JavaScript. The tab will automatically close when the information is rendered and found.
 
 ### Save file in stash folder
 
