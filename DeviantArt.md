@@ -38,7 +38,7 @@ for potentially a higher resolution image.
 
 *Not guaranteed. Has more success on older submitted images.*
 
-If the new image path exists and the file size is greater, then the download url is changed to the new path.
+If the new image path exists and the resolution is greater, then the download url is changed to the new path.
 
 ### Download stash links in description
 
