@@ -50,4 +50,4 @@ Enable this setting to download all content from the `Sta.sh` links.
 
 If `Sta.sh` files are saved in a different folder, enable this option to save the main submission in the same folder as the `Sta.sh`.
 
-Useful if the `Sta.sh` files are "alts" to keep the main image and "alts" together.
+Useful if the `Sta.sh` files are variations of the submission to keep the main image and "alts" together.
