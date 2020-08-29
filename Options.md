@@ -46,6 +46,11 @@ Use the Save As prompt to choose where to save the file. *Warning!* This will op
 ### Icons Size
 Set the size of the icons that appear over the thumbnails. The number corresponds to the width and height of the icon in pixels.
 
+### Add Screen
+A transparent screen will cover thumbnails that have been saved.
+
+**Screen Opacity** : Set the opacity of the screen when it is enabled.
+
 ## General Site Options
 ### Making the filestring
 For every site there are options to create filestrings to customize the output filename or folder.
