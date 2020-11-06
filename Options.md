@@ -51,6 +51,20 @@ A transparent screen will cover thumbnails that have been saved.
 
 **Screen Opacity** : Set the opacity of the screen when it is enabled.
 
+### Queue
+When selecting a large amount of submissions to download. Later submissions will wait in a queue before starting their download process.
+
+**Concurrent Downloads**: Number of submissions that will download at the same time.
+
+**Wait Time**: Wait time after a submission has been downloaded until the next submission in the queue starts to download.
+
+### Page Info Bar
+This is a UI bar that will show on the bottom left of the screen that will show information about submission being downloaded on the page.
+Some information includes
+- Total page download progress
+- Submissions recently saved
+- Files recently saved
+
 ## General Site Options
 ### Making the filestring
 For every site there are options to create filestrings to customize the output filename or folder.
