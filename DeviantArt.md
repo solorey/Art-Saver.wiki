@@ -40,6 +40,21 @@ for potentially a higher resolution image.
 
 If the new image path exists and the resolution is greater, then the download url is changed to the new path.
 
+### Save literature as
+
+Content metas such as `story` `description` and `stashDescription` have different formats depending on the value chosen.
+
+- **HTML**: Content contains HTML from the site used to write the content.
+- **Text**: Content contains plain text.
+
+### Include the main story image
+
+Some literature before eclipse would contain a image before the story that would show as a preview. These images are no longer shown in eclipse but they can still be retrieved. Images can also be inside the story. These images are still shown but one of them may count as a preview. Turn this option off if the main preview image is the same as an image inside the story.
+
+### Embed images in the HTML file
+
+All images in the content metas are converted to data urls.
+
 ### Download stash links in description
 
 Sometimes the user may include links to `Sta.sh` in the description of the submission. `Sta.sh` is simply a site for DeviantArt that holds content before publicly posting it to DeviantArt. A user may use `Sta.sh` as a way to hold "alts" or versions of the submission with slight changes.
