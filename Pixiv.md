@@ -3,8 +3,8 @@ This is information specific to Pixiv.
 What meta is saved
 
 ```
-{site}: {
-    {userId}: [ {submissionId}, ⋯ ],
+{site: string}: {
+    {userId: string}: [ {submissionId: int}, ⋯ ],
         ⋮
 }
 ```
