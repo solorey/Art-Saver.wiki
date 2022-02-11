@@ -3,8 +3,8 @@ This is information specific to FurAffinity.
 What meta is saved
 
 ```
-{site}: {
-    {userLower}: [ {submissionId}, ⋯ ],
+{site: string}: {
+    {userLower: string}: [ {submissionId: int}, ⋯ ],
         ⋮
 }
 ```
