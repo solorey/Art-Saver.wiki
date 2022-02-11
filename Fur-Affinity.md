@@ -1,4 +1,4 @@
-This is information specific to FurAffinity.
+This is information specific to Fur Affinity.
 
 What meta is saved
 
