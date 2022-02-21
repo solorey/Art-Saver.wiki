@@ -6,7 +6,7 @@ For more specific site options, check out [Supported Sites](https://github.com/s
 For every submission that is downloaded, only three pieces of information are saved for later use.
 - **Site** : `string`
 - **User** : `string`
-- **Id** : `integer`
+- **Id** : `int | string`
 
 The information is stored in a `json` structure as follows
 ```
