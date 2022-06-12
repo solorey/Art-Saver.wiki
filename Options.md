@@ -8,12 +8,12 @@ For every submission that is downloaded, only three pieces of information are sa
 - **User** : `string`
 - **Id** : `int | string`
 
-The information is stored in a `json` structure as follows
+The information is stored in a `JSON` structure as follows
 ```
 {
     <Site>: {
         <User>: [ <Id>, ⋯ ],
-          ⋮
+        ⋮
     },
     ⋮
 }
@@ -21,12 +21,10 @@ The information is stored in a `json` structure as follows
 
 
 ## Global Options
-### Upload own saved userlist
-Here you can upload your own userlist to use in this addon. The file must be in `json` format and follow the structure listed above.
-
-**Export** : The current userlist is saved to your computer.
-
-**Reset** : The userlist is set to blank.  No checkmarks will show and all submissions are available for download again.
+### Theme
+- **Preferred**: The theme is light or dark depending on system preferences.
+- **Light**
+- **Dark**
 
 ### File conflict
 If a file of the same name exists in the save location, you can...
