@@ -89,6 +89,6 @@ Initial value: `{meta}` -> `abcdefghijklmnopqrstuvwxyz`
 
 ## Parent metas
 
-If as submission was found within another submission. The parent submissions meta values can be accessed by adding `^` to the end of the meta name `{meta^}` and before any modifications `{meta^!mod}`.
+If a submission was found within another submission. The parent submissions meta values can be accessed by adding `^` to the end of the meta name `{meta^}` and before any modifications `{meta^!mod}`.
 
 This is currently only available for DeviantArt stash submissions.
