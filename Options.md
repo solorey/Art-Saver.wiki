@@ -46,19 +46,9 @@ Some information includes
 - Files recently saved
 
 ## General Site Options
-### Making the filestring
-For every site there are options to create filestrings to customize the output filename or folder.
+### Making the path template
+For every site there are options to create a path template to customize the output filename or folder.
 
 **User folder** : This is used only for the page action popup. If you have your files organized by user, it is used to open the user folder. It does not effect were submission files are downloaded.
 
-**Save File as** : This filestring is used as the custom filename for the downloaded submission.
-
-Here is an example filestring.
-
-`Saved/{site}/{userName}/{submissionId}_{title}_by_{userName}.{ext}`
-
-Every word wrapped in `{}` is a meta. This is a piece of information related the file being downloaded. All `{metas}` will be replaced with the appropriate extracted information when the file is downloaded. To know which `{metas}` are available click the help button under the textarea. Every site has different `{metas}` that are available. All `{metas}` are case sensitive.
-
-Every `/` is a folder the file will be saved in. If the folder does not exist, it will be created.
-
-It is recommended to at least have `{submissionId}` somewhere in the filestring. It is unique to every submission, can keep your files in chronological order, and can help find the exact webpage from where it was downloaded from.
+**Save File as** : This path template is used as the custom filename for the downloaded submission.
