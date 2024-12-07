@@ -4,7 +4,7 @@ What meta is saved
 
 ```
 {site: string}: {
-    {userName: string}: [ {submissionId: int}, ⋯ ],
+    {userId: string}: [ {submissionId: int}, ⋯ ],
         ⋮
 }
 ```
@@ -42,7 +42,7 @@ If the new image path exists and the resolution is greater, then the download ur
 
 ### Save literature as
 
-Content metas such as `story` `description` and `stashDescription` have different formats depending on the value chosen.
+Content metas such as `story` and `description` have different formats depending on the value chosen.
 
 - **HTML**: Content contains HTML from the site used to write the content.
 - **Text**: Content contains plain text.
