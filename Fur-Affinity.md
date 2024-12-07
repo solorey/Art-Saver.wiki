@@ -4,7 +4,7 @@ What meta is saved
 
 ```
 {site: string}: {
-    {userLower: string}: [ {submissionId: int}, ⋯ ],
+    {userId: string}: [ {submissionId: int}, ⋯ ],
         ⋮
 }
 ```
