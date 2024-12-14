@@ -4,6 +4,7 @@ Here is a list of currently supported sites and what is possible to download.
 |-|-|-|
 |[DeviantArt Legacy/Eclipse][deviantart-options]|[deviantart.com][deviantart-site]|Images, SWF, Video, PDF, Literature, <br>Any submission with a download button|
 |[Twitter][twitter-options]|[twitter.com][twitter-site]|Images, Video|
+|[Bluesky][bluesky-options]|[bsky.app][bluesky-site]|Images, Video|
 |[Pixiv][pixiv-options]|[pixiv.net][pixiv-site]|Images, Uqoira|
 |[Fur Affinity Classic/Modern][furaffinity-options]|[furaffinity.net][furaffinity-site]|All submissions|
 |[Inkbunny][inkbunny-options]|[inkbunny.net][inkbunny-site]|Images, Video,<br>Any submission with a download button|
@@ -13,6 +14,9 @@ Here is a list of currently supported sites and what is possible to download.
 
 [twitter-options]: https://github.com/solorey/Art-Saver/wiki/Twitter
 [twitter-site]: https://twitter.com/
+
+[bluesky-options]: https://github.com/solorey/Art-Saver/wiki/Bluesky
+[bluesky-site]: https://bsky.app/
 
 [pixiv-options]: https://github.com/solorey/Art-Saver/wiki/Pixiv
 [pixiv-site]: https://www.pixiv.net/
