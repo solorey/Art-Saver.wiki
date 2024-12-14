@@ -1,4 +1,4 @@
-This is information specific to Twitter.
+This is information specific to X (Twitter).
 
 What meta is saved
 
@@ -8,3 +8,5 @@ What meta is saved
         ⋮
 }
 ```
+
+`{site}` currently equals `twitter`
