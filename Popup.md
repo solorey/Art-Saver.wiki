@@ -49,10 +49,3 @@ Some stats upon clicking will open a search box. The search box shows a scrollab
 If the search box is a list of
 - Users : Clicking will take you the the user's homepage.
 - Submission Ids : Click will take you to the submission page.
-
-### Searching
-
-Typing in the search bar will immediately start filtering the list. Searching is case insensitive.
-
-The search bar supports JavaScript regular expressions. Just type the expression do not wrap it in `/`.
-
