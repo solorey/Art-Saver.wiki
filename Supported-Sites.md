@@ -3,6 +3,7 @@ Here is a list of currently supported sites and what is possible to download.
 |Site|Url|Capabilities|
 |-|-|-|
 |[DeviantArt Legacy/Eclipse][deviantart-options]|[deviantart.com][deviantart-site]|Images, SWF, Video, PDF, Literature, <br>Any submission with a download button|
+|[Newgrounds][newgrounds-options]|[newgrounds.com][newgrounds-site]|Images, Video, Music, <br> Games are downloaded as links|
 |[Twitter][twitter-options]|[twitter.com][twitter-site]|Images, Video|
 |[Bluesky][bluesky-options]|[bsky.app][bluesky-site]|Images, Video|
 |[Pixiv][pixiv-options]|[pixiv.net][pixiv-site]|Images, Uqoira|
@@ -11,6 +12,9 @@ Here is a list of currently supported sites and what is possible to download.
 
 [deviantart-options]: https://github.com/solorey/Art-Saver/wiki/DeviantArt
 [deviantart-site]: https://www.deviantart.com/
+
+[newgrounds-options]: https://github.com/solorey/Art-Saver/wiki/Newgrounds
+[newgrounds-site]: https://www.newgrounds.com/
 
 [twitter-options]: https://github.com/solorey/Art-Saver/wiki/Twitter
 [twitter-site]: https://twitter.com/
