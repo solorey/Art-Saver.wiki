@@ -6,6 +6,7 @@ Here is a list of currently supported sites and what is possible to download.
 |[Newgrounds][newgrounds-options]|[newgrounds.com][newgrounds-site]|Images, Video, Music, <br> Games are downloaded as links|
 |[Twitter][twitter-options]|[twitter.com][twitter-site]|Images, Video|
 |[Bluesky][bluesky-options]|[bsky.app][bluesky-site]|Images, Video|
+|[Itaku][itaku-options]|[[bsky.app](https://itaku.ee)][itaku-site]|All submissions|
 |[Pixiv][pixiv-options]|[pixiv.net][pixiv-site]|Images, Uqoira|
 |[Fur Affinity Classic/Modern][furaffinity-options]|[furaffinity.net][furaffinity-site]|All submissions|
 |[Inkbunny][inkbunny-options]|[inkbunny.net][inkbunny-site]|Images, Video,<br>Any submission with a download button|
@@ -21,6 +22,9 @@ Here is a list of currently supported sites and what is possible to download.
 
 [bluesky-options]: https://github.com/solorey/Art-Saver/wiki/Bluesky
 [bluesky-site]: https://bsky.app/
+
+[itaku-options]: https://github.com/solorey/Art-Saver/wiki/Itaku
+[itaku-site]: https://https://itaku.ee/
 
 [pixiv-options]: https://github.com/solorey/Art-Saver/wiki/Pixiv
 [pixiv-site]: https://www.pixiv.net/
