@@ -90,7 +90,7 @@ Initial value: `{meta}` -> `abcdefghijklmnopqrstuvwxyz`
 ### Substitute
 - Syntax: `!s/<search?>/<replace?>/<flags?>`
 
-Search and replace. This uses [String.replace](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace) to return a new value.
+Search and replace. This uses [String.replace()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace) to return a new value.
 
 `<search>` is always a [Regular_expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)
 
