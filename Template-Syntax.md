@@ -69,9 +69,9 @@ Pad the value with a character. If no fill character is provided then default to
 
 Example:
 Initial value: `{meta}` -> `abc`
-- `{meta!x<6}` -> `xxxabc`
-- `{meta!<6}` -> `   abc`
-- `{meta!x>6}` -> `abcxxx`
+- `{meta!x>6}` -> `xxxabc`
+- `{meta!>6}` -> `   abc`
+- `{meta!x<6}` -> `abcxxx`
 
 ### Slice
 - Syntax: `![<start?>:<end?>]`
@@ -86,6 +86,23 @@ Initial value: `{meta}` -> `abcdefghijklmnopqrstuvwxyz`
 - `{meta![-12:-6]}` -> `opqrst`
 - `{meta![:-6]}` -> `abcdefghijklmnopqrst`
 - `{meta![-12:]}` -> `opqrstuvwxyz`
+
+### Substitute
+- Syntax: `!s/<search?>/<replace?>/<flags?>`
+
+Search and replace. This uses [String.replace](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace) to return a new value.
+
+`<search>` is always a [Regular_expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)
+
+Flags are the same that are used for creating a [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions#advanced_searching_with_flags)
+
+Example:
+Initial value: `{meta}` -> `aAa_bBb_aAa`
+- `{meta!s/a/x/}` -> `xAa_bBb_aAa`
+- `{meta!s/a/x/g}` -> `xAx_bBb_xAx`
+- `{meta!s/a/x/ig}` -> `xxx_bBb_xxx`
+- `{meta!s/a+/x/ig}` -> `x_bBb_x`
+- `{meta!s/[a-z]+/x/ig}` -> `x_x_x`
 
 ## Parent metas
 
