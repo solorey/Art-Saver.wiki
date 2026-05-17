@@ -17,7 +17,7 @@ Here is a list of currently supported sites and what is possible to download.
 [newgrounds-options]: https://github.com/solorey/Art-Saver/wiki/Newgrounds
 [newgrounds-site]: https://www.newgrounds.com/
 
-[twitter-options]: https://github.com/solorey/Art-Saver/wiki/Twitter
+[twitter-options]: https://github.com/solorey/Art-Saver/wiki/X-(Twitter)
 [twitter-site]: https://x.com/
 
 [bluesky-options]: https://github.com/solorey/Art-Saver/wiki/Bluesky
