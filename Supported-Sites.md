@@ -29,7 +29,7 @@ Here is a list of currently supported sites and what is possible to download.
 [pixiv-options]: https://github.com/solorey/Art-Saver/wiki/Pixiv
 [pixiv-site]: https://www.pixiv.net/
 
-[furaffinity-options]: https://github.com/solorey/Art-Saver/wiki/FurAffinity
+[furaffinity-options]: https://github.com/solorey/Art-Saver/wiki/Fur-Affinity
 [furaffinity-site]: https://www.furaffinity.net/
 
 [inkbunny-options]: https://github.com/solorey/Art-Saver/wiki/Inkbunny
