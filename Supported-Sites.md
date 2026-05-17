@@ -4,7 +4,7 @@ Here is a list of currently supported sites and what is possible to download.
 |-|-|-|
 |[DeviantArt Legacy/Eclipse][deviantart-options]|[deviantart.com][deviantart-site]|Images, SWF, Video, PDF, Literature, <br>Any submission with a download button|
 |[Newgrounds][newgrounds-options]|[newgrounds.com][newgrounds-site]|Images, Video, Music, <br> Games are downloaded as links|
-|[X (Twitter)][twitter-options]|[twitter.com][twitter-site]|Images, Video|
+|[X (Twitter)][twitter-options]|[x.com][twitter-site]|Images, Video|
 |[Bluesky][bluesky-options]|[bsky.app][bluesky-site]|Images, Video|
 |[Itaku][itaku-options]|[itaku.ee][itaku-site]|All submissions|
 |[Pixiv][pixiv-options]|[pixiv.net][pixiv-site]|Images, Uqoira|
