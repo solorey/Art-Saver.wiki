@@ -32,7 +32,7 @@ If the page is specific to a user then this tab will show.
 
 *How the Folder button works. **Warning!** It is hacky.*
 
-The current Webextension API does not normally have access to the filesystem. However with the `Downloads` permission, it is possible to open the folder of a recently downloaded file.
+The current WebExtension API does not normally have access to the filesystem. However with the `Downloads` permission, it is possible to open the folder of a recently downloaded file.
 
 The way this button works is that it downloads an empty file to the folder described in the `User folder` option in the sites options, opens the folder the file was downloaded to, and immediately deletes the file and the files download history, leaving you with an open window of the users folder.
 
